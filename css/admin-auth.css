@@ -20,6 +20,10 @@
     transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
 }
 
+.admin-connect-btn.hidden {
+    display: none;
+}
+
 .admin-connect-btn .material-symbols-outlined {
     font-size: 1.05rem;
 }

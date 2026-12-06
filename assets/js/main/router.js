@@ -2,9 +2,9 @@
    router.js — Single event listener hub for the entire page
    ============================================================ */
 
-import { openModal, closeModal, closeAllModals } from "../global/modal.js?v=b5689739.c2f9c3e";
-import { initApp, switchCampaign } from "./main.js?v=b5689739.c2f9c3e";
-import { openVoteModal, copySelectionSummary } from "./budget.js?v=b5689739.c2f9c3e";
+import { openModal, closeModal, closeAllModals } from "../global/modal.js?v=f3e89e62.d08a1e6";
+import { initApp, switchCampaign } from "./main.js?v=f3e89e62.d08a1e6";
+import { openVoteModal, copySelectionSummary } from "./budget.js?v=f3e89e62.d08a1e6";
 import {
     openProjectDetail,
     toggleProjectSelection,
@@ -14,12 +14,12 @@ import {
     setSearchQuery,
     setSortBy,
     resetFilters,
-} from "./projects.js?v=b5689739.c2f9c3e";
+} from "./projects.js?v=f3e89e62.d08a1e6";
 import {
     openAdminLoginModal,
     handleAdminLogin,
     handleAdminLogout,
-} from "./adminAuth.js?v=b5689739.c2f9c3e";
+} from "./adminAuth.js?v=f3e89e62.d08a1e6";
 
 /* === DISPATCHERS === */
 async function handleClick(el) {
