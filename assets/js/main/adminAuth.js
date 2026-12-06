@@ -2,7 +2,7 @@
    adminAuth.js — Top-right Admin Connect button & login modal
    ============================================================ */
 
-import { openModal, closeModal, showSuccess } from "../global/modal.js?v=062d0dc0.203d912";
+import { openModal, closeModal, showSuccess } from "../global/modal.js?v=54a2952a.197dd35";
 
 let currentUser = null;
 let currentProfile = null;

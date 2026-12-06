@@ -58,9 +58,9 @@
 
 /* Title text */
 .site-title {
-    font-family: "Audiowide", cursive;
-    font-size: 1.2rem;
-    font-weight: 400; /* Monoton only ships weight 400 */
+    font-family: "Roboto";
+    font-size: 1.4rem;
+    font-weight: 600; /* Monoton only ships weight 400 */
     text-transform: uppercase;
     color: var(--primary-title);
     white-space: nowrap;
