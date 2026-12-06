@@ -21,7 +21,7 @@ CREATE POLICY "categories_public_read" ON "public"."categories"
 DROP POLICY IF EXISTS "projects_public_read" ON "public"."projects";
 CREATE POLICY "projects_public_read" ON "public"."projects"
     FOR SELECT TO anon, authenticated
-    USING (status = 'published' AND is_test = false);
+    USING (status = 'published');
 
 -- Admin (role > 0) full management of campaigns, categories, and projects
 DROP POLICY IF EXISTS "campaigns_admin_all" ON "public"."campaigns";

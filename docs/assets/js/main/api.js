@@ -31,13 +31,21 @@ export async function fetchCategories() {
 }
 
 export async function fetchProjects(campaignId) {
-    const { data, error } = await client()
-        .from("projects")
-        .select("id, campaign_id, code, title, summary, description, category, cost_annual, cost_total, duration_years, is_recurring, cost_details, subsidy_info, subsidy_rate_max, location, image_url, vigilance_notes, status, display_order")
+    let query = client()
+        .from("valid_projects")
+        .select("*")
         .eq("campaign_id", campaignId)
         .eq("status", "published")
-        .eq("is_test", false)
+
+    // test are only visible when developing locally
+    if (!APP_CONFIG.DEV) {
+        query = query.not("is_test", "is", true);
+    } 
+
+    const { data, error } = await query
         .order("display_order", { ascending: true });
+
+    console.log("Fetched projects data:", data);
 
     if (error) throw error;
     return data || [];

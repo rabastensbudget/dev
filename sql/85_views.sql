@@ -8,7 +8,6 @@ CREATE VIEW "public"."valid_projects" WITH (security_invoker=on) AS
    FROM public.projects p
    JOIN public.campaigns c ON c.id = p.campaign_id
   WHERE p.status = 'published'
-    AND p.is_test = false
     AND c.is_active = true;
 
 -- Aggregated vote counts per project (only exposed when campaign.results_public = true).
