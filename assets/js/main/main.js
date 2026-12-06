@@ -2,12 +2,12 @@
    main.js — Page bootstrap & campaign switching orchestrator
    ============================================================ */
 
-import { fetchActiveCampaigns, fetchCategories, fetchProjects } from "./api.js?v=54a2952a.197dd35";
-import { state, loadSelectionForCampaign } from "./state.js?v=54a2952a.197dd35";
-import { renderCampaignHero, renderBudgetGauge } from "./budget.js?v=54a2952a.197dd35";
-import { renderCategoryChips, renderProjectsGrid } from "./projects.js?v=54a2952a.197dd35";
-import { refreshAdminSession } from "./adminAuth.js?v=54a2952a.197dd35";
-import { showError } from "../global/modal.js?v=54a2952a.197dd35";
+import { fetchActiveCampaigns, fetchCategories, fetchProjects } from "./api.js?v=b5689739.c2f9c3e";
+import { state, loadSelectionForCampaign } from "./state.js?v=b5689739.c2f9c3e";
+import { renderCampaignHero, renderBudgetGauge } from "./budget.js?v=b5689739.c2f9c3e";
+import { renderCategoryChips, renderProjectsGrid } from "./projects.js?v=b5689739.c2f9c3e";
+import { refreshAdminSession } from "./adminAuth.js?v=b5689739.c2f9c3e";
+import { showError } from "../global/modal.js?v=b5689739.c2f9c3e";
 
 let initialized = false;
 

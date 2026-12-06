@@ -8,9 +8,9 @@ import {
     escapeHtml,
     getProjectById,
     saveSelection,
-} from "./state.js?v=54a2952a.197dd35";
-import { renderBudgetGauge } from "./budget.js?v=54a2952a.197dd35";
-import { openModal } from "../global/modal.js?v=54a2952a.197dd35";
+} from "./state.js?v=b5689739.c2f9c3e";
+import { renderBudgetGauge } from "./budget.js?v=b5689739.c2f9c3e";
+import { openModal } from "../global/modal.js?v=b5689739.c2f9c3e";
 
 function getCategoryMeta(catId) {
     return state.categoryById.get(catId) || {

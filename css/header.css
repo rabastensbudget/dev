@@ -13,7 +13,7 @@
     align-items: center;
     gap: 0rem;
     text-decoration: none;
-    color: var(--primary-title);
+    color: var(--primary-text);
 }
 
 /* Keep the drawer button left and push search/source to the right */
@@ -38,7 +38,7 @@
     margin-left: 0;
     margin-right: 0.1rem;
 
-    --logo-color: var(--primary-title);
+    --logo-color: var(--primary-text);
     --logo-detail: var(--primary-fg);
     --logo-weight: 0;
     color: var(--logo-color);
@@ -60,9 +60,11 @@
 .site-title {
     font-family: "Roboto";
     font-size: 1.4rem;
+    letter-spacing: 0.08em;
+    font-style: oblique;
     font-weight: 600; /* Monoton only ships weight 400 */
     text-transform: uppercase;
-    color: var(--primary-title);
+    color: var(--primary-text);
     white-space: nowrap;
 }
 
