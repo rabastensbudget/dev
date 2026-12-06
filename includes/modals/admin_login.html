@@ -1,0 +1,56 @@
+<div id="admin-login-modal" class="modal-overlay hidden" data-action="close-modal">
+    <div class="modal-card modal-small admin-modal" data-no-action role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+        <button type="button" class="modal-close" data-allow-action data-action="close-modal" aria-label="Fermer">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+
+        <div class="admin-modal__header">
+            <span class="material-symbols-outlined admin-modal__icon">admin_panel_settings</span>
+            <h2 class="admin-modal__title" id="admin-modal-title">Espace administrateur</h2>
+        </div>
+
+        <!-- Logged-out state -->
+        <form id="admin-login-form" class="admin-login-form" data-submit-action="admin-login">
+            <p class="admin-modal__subtitle">Réservé aux élus et gestionnaires de la plateforme. Les habitants votent sans compte.</p>
+
+            <label class="admin-field">
+                <span>Email</span>
+                <input type="email" id="admin-email" name="email" required autocomplete="username" placeholder="admin@rabastensbudget.fr">
+            </label>
+
+            <label class="admin-field">
+                <span>Mot de passe</span>
+                <input type="password" id="admin-password" name="password" required autocomplete="current-password" placeholder="••••••••">
+            </label>
+
+            <p class="admin-login-error hidden" id="admin-login-error" role="alert"></p>
+
+            <div class="admin-modal__actions">
+                <button type="button" class="btn-secondary" data-allow-action data-action="close-modal">Annuler</button>
+                <button type="submit" class="btn-primary" id="admin-login-submit">
+                    <span class="material-symbols-outlined">login</span>
+                    <span>Se connecter</span>
+                </button>
+            </div>
+        </form>
+
+        <!-- Logged-in state -->
+        <div id="admin-connected-panel" class="admin-connected-panel hidden">
+            <div class="admin-connected-badge">
+                <span class="material-symbols-outlined">verified</span>
+                <div>
+                    <strong id="admin-connected-name">Administrateur</strong>
+                    <div class="admin-connected-email" id="admin-connected-email"></div>
+                </div>
+            </div>
+            <p class="admin-modal__subtitle">La page de gestion des campagnes et projets arrive bientôt.</p>
+            <div class="admin-modal__actions">
+                <button type="button" class="btn-secondary" data-allow-action data-action="close-modal">Fermer</button>
+                <button type="button" class="btn-danger" data-allow-action data-action="admin-logout">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span>Se déconnecter</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

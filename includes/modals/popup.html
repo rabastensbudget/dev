@@ -1,0 +1,37 @@
+<div id="success-modal" class="modal-overlay success hidden" data-action="close-modal">
+    <div class="modal-card success" data-no-action role="dialog" aria-modal="true">
+        <button id="modal-close" class="modal-close" data-allow-action data-action="close-modal" aria-label="Fermer">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <div id="modal-content" class="modal-content">
+            <span class="notice-icon">✔️</span>
+            <span id="text"></span>
+        </div>
+    </div>
+</div>
+
+<div id="error-modal" class="modal-overlay error hidden" data-action="close-modal">
+    <div class="modal-card error" role="dialog" aria-modal="true">
+        <button id="modal-close" class="modal-close" data-allow-action data-action="close-modal" aria-label="Fermer">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        
+        <div id="modal-content" class="modal-content">
+            <span class="notice-icon">❌</span>
+            <span id="text"></span>
+        </div>
+        <div id="message" class="error-message"></div>
+    </div>
+</div>
+
+<div id="help-modal" class="modal-overlay info hidden" data-action="close-modal">
+    <div class="modal-card long info" data-no-action role="dialog" aria-modal="true">
+        <button class="modal-close" data-allow-action data-action="close-modal" aria-label="Fermer">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <div class="modal-content help">
+            <h3 class="help-title"><span class="notice-icon">ℹ️</span> Aide</h3>
+            <div data-string="help.md#global"></div>
+        </div>
+    </div>
+</div>
