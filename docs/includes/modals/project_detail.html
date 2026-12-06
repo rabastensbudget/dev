@@ -1,0 +1,33 @@
+<div id="project-detail-modal" class="modal-overlay hidden" data-action="close-modal">
+    <div class="modal-card long project-modal" data-no-action role="dialog" aria-modal="true" aria-labelledby="detail-title">
+        <button type="button" class="modal-close project-modal__close" data-allow-action data-action="close-modal" aria-label="Fermer">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+
+        <div class="project-modal__hero" id="detail-hero"></div>
+
+        <div class="project-modal__body">
+            <div class="project-modal__badges" id="detail-badges"></div>
+            <h2 class="project-modal__title" id="detail-title"></h2>
+
+            <div class="project-modal__cost-box" id="detail-cost-box"></div>
+
+            <p class="project-modal__description" id="detail-description"></p>
+
+            <div class="project-modal__meta" id="detail-meta"></div>
+
+            <div class="project-modal__vigilance hidden" id="detail-vigilance">
+                <span class="material-symbols-outlined">info</span>
+                <div id="detail-vigilance-text"></div>
+            </div>
+        </div>
+
+        <div class="project-modal__footer">
+            <button type="button" class="btn-secondary" data-allow-action data-action="close-modal">Fermer</button>
+            <button type="button" class="btn-primary" id="detail-toggle-btn" data-allow-action data-action="toggle-project-from-modal">
+                <span class="material-symbols-outlined" id="detail-toggle-icon">add_circle</span>
+                <span id="detail-toggle-label">Ajouter à mon budget</span>
+            </button>
+        </div>
+    </div>
+</div>

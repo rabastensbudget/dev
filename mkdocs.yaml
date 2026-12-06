@@ -62,6 +62,10 @@ extra_css:
   - assets/css/theme.css?v=dev
   - assets/css/header.css?v=dev
   - assets/css/nav.css?v=dev
+  - assets/css/modal.css?v=dev
+  - assets/css/budget.css?v=dev
+  - assets/css/projects.css?v=dev
+  - assets/css/admin-auth.css?v=dev
 
 plugins:
     - macros

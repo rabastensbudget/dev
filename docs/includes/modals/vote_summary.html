@@ -1,0 +1,28 @@
+<div id="vote-modal" class="modal-overlay hidden" data-action="close-modal">
+    <div class="modal-card long vote-modal" data-no-action role="dialog" aria-modal="true" aria-labelledby="vote-modal-title">
+        <button type="button" class="modal-close" data-allow-action data-action="close-modal" aria-label="Fermer">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+
+        <div class="vote-modal__header">
+            <span class="material-symbols-outlined vote-modal__icon">receipt_long</span>
+            <h2 class="vote-modal__title" id="vote-modal-title">Mon budget participatif</h2>
+        </div>
+
+        <div class="vote-modal__summary" id="vote-summary-banner"></div>
+        <ul class="vote-modal__list" id="vote-summary-list"></ul>
+
+        <div class="vote-modal__note">
+            <span class="material-symbols-outlined">verified_user</span>
+            <p>Votre sélection est sauvegardée localement sur cet appareil. L'enregistrement officiel des votes anonymes sera activé dès l'ouverture du scrutin.</p>
+        </div>
+
+        <div class="vote-modal__footer">
+            <button type="button" class="btn-secondary" data-allow-action data-action="close-modal">Modifier mes choix</button>
+            <button type="button" class="btn-primary" data-allow-action data-action="copy-selection-summary">
+                <span class="material-symbols-outlined">content_copy</span>
+                <span>Copier mon récapitulatif</span>
+            </button>
+        </div>
+    </div>
+</div>

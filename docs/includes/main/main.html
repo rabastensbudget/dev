@@ -1,0 +1,84 @@
+<div class="budget-page" id="budget-page">
+    <!-- Campaign Hero & Switcher -->
+    <section class="campaign-hero" id="campaign-hero" aria-label="Campagne en cours">
+        <div class="campaign-hero__inner">
+            <div class="campaign-hero__top">
+                <div class="campaign-switcher" id="campaign-switcher" role="tablist" aria-label="Campagnes actives"></div>
+                <button type="button" class="help-pill-btn" data-action="open-help-modal" aria-label="Comment ça marche ?">
+                    <span class="material-symbols-outlined">help</span>
+                    <span>Comment ça marche ?</span>
+                </button>
+            </div>
+            <h1 class="campaign-hero__title" id="campaign-title">Chargement de la campagne…</h1>
+            <p class="campaign-hero__desc" id="campaign-desc"></p>
+            <div class="campaign-hero__meta" id="campaign-meta"></div>
+        </div>
+    </section>
+
+    <!-- Sticky Budget Gauge -->
+    <section class="budget-gauge-wrap" id="budget-gauge-wrap" aria-label="Jauge budgétaire">
+        <div class="budget-gauge">
+            <div class="budget-gauge__row">
+                <div class="budget-gauge__numbers">
+                    <span class="budget-gauge__spent" id="gauge-spent">0 €</span>
+                    <span class="budget-gauge__sep">/</span>
+                    <span class="budget-gauge__max" id="gauge-max">— €</span>
+                    <span class="budget-gauge__margin" id="gauge-margin"></span>
+                </div>
+                <div class="budget-gauge__actions">
+                    <span class="budget-gauge__count" id="gauge-count">0 projet</span>
+                    <button type="button" class="gauge-reset-btn" id="gauge-reset-btn" data-action="clear-selection" title="Tout désélectionner" disabled>
+                        <span class="material-symbols-outlined">restart_alt</span>
+                    </button>
+                    <button type="button" class="gauge-validate-btn" id="gauge-validate-btn" data-action="open-vote-modal" disabled>
+                        <span class="material-symbols-outlined">how_to_vote</span>
+                        <span>Valider</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="budget-gauge__track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="gauge-track">
+                <div class="budget-gauge__fill" id="gauge-fill"></div>
+                <div class="budget-gauge__limit-tick" id="gauge-limit-tick" title="Plafond budgétaire"></div>
+            </div>
+
+            <div class="budget-gauge__status" id="gauge-status">
+                Sélectionnez vos projets prioritaires ci-dessous.
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters & Search -->
+    <section class="filters-bar" id="filters-bar" aria-label="Filtres et tri">
+        <div class="category-chips" id="category-chips" role="group" aria-label="Filtrer par catégorie"></div>
+        <div class="filters-controls">
+            <div class="search-box">
+                <span class="material-symbols-outlined search-box__icon">search</span>
+                <input
+                    type="search"
+                    id="project-search"
+                    class="search-box__input"
+                    placeholder="Rechercher un projet, un lieu…"
+                    data-input-type="project-search"
+                    autocomplete="off"
+                >
+            </div>
+            <select id="project-sort" class="sort-select" data-change-type="project-sort" aria-label="Trier les projets">
+                <option value="order">Ordre du programme</option>
+                <option value="cost-asc">Coût croissant</option>
+                <option value="cost-desc">Coût décroissant</option>
+                <option value="selected">Sélectionnés d'abord</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section" aria-label="Liste des projets">
+        <div class="projects-grid" id="projects-grid"></div>
+        <div class="projects-empty hidden" id="projects-empty">
+            <span class="material-symbols-outlined">search_off</span>
+            <p id="projects-empty-text">Aucun projet ne correspond à votre recherche.</p>
+            <button type="button" class="btn-secondary" data-action="reset-filters">Réinitialiser les filtres</button>
+        </div>
+    </section>
+</div>
