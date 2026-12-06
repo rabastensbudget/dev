@@ -1,0 +1,5 @@
+
+-- Storage buckets
+INSERT INTO "storage"."buckets" ("id", "name", "owner", "created_at", "updated_at", "public", "avif_autodetection", "file_size_limit", "allowed_mime_types", "owner_id", "type", "versioning_status", "lifecycle_configuration", "lifecycle_configuration_generation") VALUES
+('project-images', 'project-images', NULL, '2026-04-23 14:55:19.181544+00', '2026-04-23 14:55:19.181544+00', 'true', 'false', '5242880', NULL, NULL, 'STANDARD', 'DISABLED', NULL, NULL)
+ON CONFLICT (id) DO UPDATE SET "name" = EXCLUDED."name", "owner" = EXCLUDED."owner", "created_at" = EXCLUDED."created_at", "updated_at" = EXCLUDED."updated_at", "public" = EXCLUDED."public", "avif_autodetection" = EXCLUDED."avif_autodetection", "file_size_limit" = EXCLUDED."file_size_limit", "allowed_mime_types" = EXCLUDED."allowed_mime_types", "owner_id" = EXCLUDED."owner_id", "type" = EXCLUDED."type", "versioning_status" = EXCLUDED."versioning_status", "lifecycle_configuration" = EXCLUDED."lifecycle_configuration", "lifecycle_configuration_generation" = EXCLUDED."lifecycle_configuration_generation";

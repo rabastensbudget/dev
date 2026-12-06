@@ -1,0 +1,10 @@
+.vscode/
+.bak/
+.test*
+*.pyc
+site/
+venv/
+pico/
+dump/
+plan/
+signal/

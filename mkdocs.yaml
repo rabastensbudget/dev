@@ -1,0 +1,71 @@
+
+site_name: Rabastens Budget
+site_url: https://rabastensbudget.fr
+
+theme:
+  name: material
+  favicon: assets/images/logo.ico
+  logo: assets/images/logo.png
+  custom_dir: docs/assets
+  palette:
+    - scheme: default
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.footer
+
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:materialx.emoji.to_svg
+  - admonition
+  - smarty
+  - sane_lists
+  - attr_list
+  - toc:
+      permalink: true
+      toc_depth: 2-4
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Voter le budget: index.md
+
+# Hidden redirect page (kept out of nav/tabs/menus on purpose)
+not_in_nav: |
+  /admin.md
+
+extra_javascript:
+  - assets/vendor/supabase-js-2.119.2.js
+  - assets/js/global/config.js?v=dev
+  - assets/js/global/logger.js?v=dev
+  - assets/js/global/supabase.js?v=dev
+
+extra_css:
+  - assets/css/fonts.css?v=dev
+  - assets/vendor/pico.conditional.slate-2.1.1.min.css
+  - assets/css/theme.css?v=dev
+  - assets/css/header.css?v=dev
+  - assets/css/nav.css?v=dev
+
+plugins:
+    - macros
+
+hooks:
+  - hooks/supabase_env.py
+  - hooks/markdown_strings.py
