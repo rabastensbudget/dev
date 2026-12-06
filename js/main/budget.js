@@ -9,8 +9,8 @@ import {
     getActiveCampaign,
     getSelectedProjects,
     getBudgetState,
-} from "./state.js?v=f3e89e62.d08a1e6";
-import { openModal, showSuccess, showError } from "../global/modal.js?v=f3e89e62.d08a1e6";
+} from "./state.js?v=0c5cc7a5.c8451a8";
+import { openModal, showSuccess, showError } from "../global/modal.js?v=0c5cc7a5.c8451a8";
 
 function formatDeadline(iso) {
     if (!iso) return null;
